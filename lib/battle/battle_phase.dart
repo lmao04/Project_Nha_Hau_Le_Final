@@ -1,0 +1,1 @@
+enum BattlePhase { deployment, battle }
